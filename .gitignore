@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.local
+
+server/courses.json
+server/courses.json.tmp
